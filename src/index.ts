@@ -5,7 +5,7 @@ const PORT = process.env.PORT;
 
 async function main() {
 	const server = await createWebServer();
-	server.listen({ port: Number(PORT) || 2608 }, (err, address) => {
+	server.listen({ port: Number(PORT) || 2608, host: '0.0.0.0' }, (err, address) => {
 		if (err) console.error(err);
 		console.info(`Site do Dicionário Bot funcionando em ${address}.`);
 	});
